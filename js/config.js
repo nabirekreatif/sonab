@@ -4,7 +4,7 @@
  * GAS_URL terisi  = memakai backend Google Apps Script sungguhan.
  */
 window.CONFIG = {
-  GAS_URL: 'https://script.google.com/macros/s/AKfycbyvyRUQg8FgEfozq5sAYXuDMEH-hq11pzEF1UDKU_GT3EmgVZajSgi49zLmC4fLj6nq3g/exec',
+  GAS_URL: 'https://script.google.com/macros/s/AKfycbyWHAB4kG-vUC6DsyPNNPaw1OaDfnPDtOAUlcrf3CD7OITi2Rcbuzgr5-r2DwE_3B5W/exec',
   GOOGLE_CLIENT_ID: '70343572705-g1vogsah1pn867tc2mf8kid6j4p436u6.apps.googleusercontent.com',
-  VERSI: '1.7.0'
+  VERSI: '1.8.1'
 };
